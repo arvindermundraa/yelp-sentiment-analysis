@@ -3,7 +3,7 @@ pandas
 matplotlib
 seaborn
 tqdm
-torch
+torch!=2.16.0  # its macOS CPU build fails on single-review LSTM inference ("could not create a primitive")
 datasets
 tokenizers<1  # 1.0 removed tokenizers.trainers, which the vocabulary step uses
 optuna
