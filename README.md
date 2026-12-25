@@ -60,7 +60,7 @@ Pre-trained checkpoints are included for both models — no training required to
 ## Setup
 
 ```bash
-pip install numpy pandas matplotlib seaborn tqdm torch datasets tokenizers optuna wordcloud scikit-learn spacy
+pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 ```
 
@@ -89,13 +89,14 @@ python test_script.py
 | `best_lstm_yelp_model.pth` | Pre-trained BiLSTM weights |
 | `best_cnn_lstm_yelp_model.pth` | Pre-trained CNN-BiLSTM weights |
 | `Data_Mining_Project_Report.pdf` | Full project report with methodology and results |
-| `index.html` / `styles.css` | Interactive web interface for live model inference |
+| `index.html` / `styles.css` | Static project page with the figures and results |
+| `requirements.txt` | Python dependencies |
 
 ---
 
-## Web Interface
+## Project Page
 
-A browser-based inference UI is included. Open `index.html` directly in any browser to interact with model predictions visually — no server required.
+`index.html` is a static page that presents the data analysis, model architectures and results. Open it directly in any browser — no server required. It does not run the models; to get predictions, use `test_script.py` or the notebook.
 
 ---
 

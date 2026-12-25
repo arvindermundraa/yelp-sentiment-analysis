@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+torch
+datasets
+tokenizers<1  # 1.0 removed tokenizers.trainers, which the vocabulary step uses
+optuna
+wordcloud
+scikit-learn
+spacy
